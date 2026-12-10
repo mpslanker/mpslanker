@@ -4,7 +4,7 @@
 
 - [mpslanker/openterface-host-unified](https://github.com/mpslanker/openterface-host-unified) - an experimental integration project (1 month ago)
 - [TechxArtisanStudio/Openterface_MacOS](https://github.com/TechxArtisanStudio/Openterface_MacOS) - Openterface MacOS App source code (1 month ago)
-- [slaro/p5py-demos](https://github.com/slaro/p5py-demos) - p5 python demos (1 month ago)
+- [slaro/p5py-demos](https://github.com/slaro/p5py-demos) - p5 python demos (2 months ago)
 - [foks-proj/go-foks](https://github.com/foks-proj/go-foks) - Go implementation of FOKS -- client and server (9 months ago)
 
 #### 🌱 My latest projects
